@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conexión y Manejo Equino — Sobre Nosotros</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/sobre.css">
+</head>
+<body id="sobre">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div style="display:flex;align-items:center;gap:12px">
+                <img src="img/BH.jpg" alt="Logo Conexión Equina" class="logo">
+                <div>
+                    <div style="font-weight:800">Conexión y Manejo Equino <span style="color:var(--accent)">TORRES</span></div>
+                    <div style="font-size:12px;color:var(--muted)">Conexión • Monta • Bienestar</div>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Menú principal">
+                <a href="index.html">Menú Principal</a>
+                <a href="inicio.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="sobre-nosotros" class="section">
+            <h2>Sobre nosotros</h2>
+            <p style="color:var(--muted)">Somos una familia dedicada al manejo equino responsable desde 2015. Enfocados en la conexión, el bienestar animal y la formación de jinetes.</p>
+
+            <div class="cards">
+                <article class="card" aria-labelledby="g1">
+                    <img src="img/CC.jpg" alt="Imagen de Conexión" class="card-image">
+                    <h3 id="g1">Conexión</h3>
+                    <p style="color:var(--muted)">Técnicas para establecer una relación de confianza con el caballo.</p>
+                    <a href="cursos.html#conexion" class="btn">Ver Cursos de Conexión</a>
+                </article>
+                <article class="card" aria-labelledby="g2">
+                    <img src="img/BC.jpg" alt="Imagen de Bienestar" class="card-image">
+                    <h3 id="g2">Bienestar</h3>
+                    <p style="color:var(--muted)">Protocolos sanitarios, nutrición adecuada y manejo respetuoso.</p>
+                    <a href="cursos.html#bienestar" class="btn">Ver Cursos de Bienestar</a>
+                </article>
+                <article class="card" aria-labelledby="g3">
+                    <img src="img/FC.jpg" alt="Imagen de Formación" class="card-image">
+                    <h3 id="g3">Formación</h3>
+                    <p style="color:var(--muted)">Entrenamiento para jinetes de todos los niveles.</p>
+                    <a href="cursos.html#formacion" class="btn">Ver Cursos de Formación</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="servicios" class="section">
+            <h2>Servicios</h2>
+            <ul style="color:var(--muted);line-height:1.8">
+                <li>Cursos de monta y manejo equino</li>
+                <li>Asesoría en bienestar animal</li>
+                <li>Programas de entrenamiento personalizado</li>
+                <li>Clínica veterinaria de campo (turnos)</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p style="margin:0;color:var(--muted)">© <span id="year"></span> Conexión y Manejo Equino — Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

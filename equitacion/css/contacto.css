@@ -1,0 +1,105 @@
+/* Estilos para el formulario de contacto */
+#contact-form {
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: var(--muted);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--muted);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Estilos para los enlaces a redes sociales */
+.social-links {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 10px;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos para la sección de marca personal */
+#marca-personal {
+  padding: 40px 0; /* Espacio superior e inferior */
+  text-align: center; /* Centrar el contenido */
+}
+
+/* Estilos para la tarjeta de identidad */
+.card-identidad {
+  display: flex; /* Usamos flexbox para alinear la imagen y el texto */
+  align-items: center; /* Centramos verticalmente los elementos */
+  gap: 20px; /* Espacio entre la imagen y el texto */
+  padding: 20px; /* Espacio interno */
+  background: var(--card); /* Color de fondo */
+  border-radius: var(--radius); /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra */
+  max-width: 800px; /* Ancho máximo de la tarjeta */
+  margin: 0 auto; /* Centrar la tarjeta horizontalmente */
+  text-align: left; /* Alinear el texto a la izquierda */
+}
+
+/* Estilos para la imagen del estudiante */
+.foto-identidad {
+  width: 120px; /* Ancho fijo para la imagen */
+  height: 120px; /* Alto fijo para la imagen */
+  border-radius: 50%; /* Hace que la imagen sea redonda */
+  object-fit: cover; /* Recorta la imagen para que se ajuste al contenedor */
+  border: 3px solid var(--accent); /* Agrega un borde de color */
+}
+
+/* Estilos para el nombre del estudiante */
+.nombre {
+  font-size: 1.4rem; /* Tamaño de la fuente para el nombre */
+  margin-bottom: 5px; /* Espacio debajo del nombre */
+  color: var(--accent-2); /* Color del nombre */
+}
+
+/* Estilos para el slogan del estudiante */
+.slogan {
+  font-style: italic; /* Estilo itálico para el slogan */
+  color: var(--muted); /* Color del slogan */
+  margin-bottom: 10px; /* Espacio debajo del slogan */
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+  .card-identidad {
+    flex-direction: column; /* Apilar la imagen y el texto en pantallas pequeñas */
+    align-items: center; /* Centrar los elementos en pantallas pequeñas */
+    text-align: center; /* Centrar el texto en pantallas pequeñas */
+  }
+
+  .foto-identidad {
+    width: 100px; /* Reducir el tamaño de la imagen en pantallas pequeñas */
+    height: 100px;
+    margin-bottom: 10px; /* Espacio debajo de la imagen en pantallas pequeñas */
+  }
+}

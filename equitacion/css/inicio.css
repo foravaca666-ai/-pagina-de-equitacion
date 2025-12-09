@@ -1,0 +1,116 @@
+/* Estilos generales */
+body {
+  margin: 0; /* Elimina el margen por defecto del body */
+  padding: 0; /* Elimina el padding por defecto del body */
+}
+
+/* Hero Section */
+.hero {
+  padding: 30px 0; /* Reduce aún más el padding superior e inferior */
+  text-align: center;
+  background: url('../img/caballocorriendo.jpg') center/cover no-repeat;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* Dark overlay */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content > *:first-child {
+  margin-top: 0; /* Elimina el margen superior del primer elemento */
+}
+
+.hero h1 {
+  font-size: 2.6rem; /* Reduce ligeramente el tamaño de la fuente del título */
+  margin-bottom: 8px; /* Reduce aún más el margen inferior del título */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  line-height: 1.2; /* Reduce la altura de línea del título */
+}
+
+.hero .lead {
+  font-size: 1.1rem; /* Reduce ligeramente el tamaño de la fuente del párrafo */
+  margin-bottom: 12px; /* Reduce aún más el margen inferior del párrafo */
+  color: #ddd;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  line-height: 1.4; /* Reduce la altura de línea del párrafo */
+}
+
+.stat-list {
+  display: flex;
+  justify-content: center;
+  gap: 12px; /* Reduce aún más el espacio entre los elementos de la lista */
+  margin-top: 12px; /* Reduce aún más el margen superior de la lista */
+}
+
+.stat {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px; /* Reduce aún más el padding del elemento */
+  border-radius: var(--radius);
+  text-align: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* Reduce aún más la sombra del elemento */
+}
+
+.stat strong {
+  font-size: 1.4rem; /* Reduce ligeramente el tamaño de la fuente del texto en negrita */
+  display: block;
+}
+
+.stat div {
+  font-size: 0.9rem; /* Reduce ligeramente el tamaño de la fuente del texto */
+  color: #eee;
+}
+
+/* Hero Card */
+.hero-card {
+  background: rgba(30, 30, 30, 0.8);
+  padding: 12px; /* Reduce aún más el padding de la tarjeta */
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Reduce aún más la sombra de la tarjeta */
+  margin-top: 15px; /* Reduce aún más el margen superior de la tarjeta */
+}
+
+.hero-card h3 {
+  font-size: 1.4rem; /* Reduce ligeramente el tamaño de la fuente del título de la tarjeta */
+  margin-bottom: 6px; /* Reduce aún más el margen inferior del título de la tarjeta */
+}
+
+.hero-card p {
+  font-size: 0.9rem; /* Reduce ligeramente el tamaño de la fuente del párrafo de la tarjeta */
+  color: #ddd;
+  margin-bottom: 10px; /* Reduce aún más el margen inferior del párrafo de la tarjeta */
+  line-height: 1.3; /* Reduce la altura de línea del párrafo de la tarjeta */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.0rem; /* Reduce aún más el tamaño de la fuente del título en pantallas pequeñas */
+  }
+
+  .hero .lead {
+    font-size: 0.9rem; /* Reduce aún más el tamaño de la fuente del párrafo en pantallas pequeñas */
+  }
+
+  .stat-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat {
+    width: 80%;
+  }
+}

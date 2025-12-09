@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Conexión y Manejo Equino — Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body id="contacto">
+    <header class="site-header">
+        <div class="container header-inner">
+            <div style="display:flex;align-items:center;gap:12px">
+                <img src="img/BH.jpg" alt="Logo Conexión Equina" class="logo">
+                <div>
+                    <div style="font-weight:800">Conexión y Manejo Equino <span style="color:var(--accent)">TORRES</span></div>
+                    <div style="font-size:12px;color:var(--muted)">Conexión • Monta • Bienestar</div>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Menú principal">
+                <a href="index.html">Menú Principal</a>
+                <a href="inicio.html">Inicio</a>
+                <a href="sobre.html">Sobre nosotros</a>
+                <a href="cursos.html">Cursos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="contacto" class="section">
+            <h2>Contacto</h2>
+            <div class="contact-card">
+                <div class="contact-row">
+                    <strong>Tel:</strong>
+                    <span style="color:var(--muted)">+51 961526869</span>
+                </div>
+                <div class="contact-row">
+                    <strong>Email:</strong>
+                    <a href="mailto:foravaca@hotmail.com" style="color:var(--accent);text-decoration:none">foravaca@hotmail.com</a>
+                </div>
+                <div class="contact-row">
+                    <strong>Dirección:</strong>
+                    <span style="color:var(--muted)">av.ejercito nº 942,yunguyo , Perú</span>
+                </div>
+                
+            </div>
+
+            <h3>Envíanos un mensaje</h3>
+            <form id="contact-form" action="enviar_correo.php" method="POST">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <div id="form-message"></div> <!-- Espacio para mostrar mensajes de éxito/error -->
+            </form>
+             <div style="margin-top:8px">
+                    <a class="btn" href="mailto:manejoequinotorres@hotmail.com?subject=Consulta%20manejo%20equino">Enviar correo</a>
+                </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/ricardo.choquetorres.3/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://wa.me/51961526869" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
+        </section>
+
+        <section id="marca-personal" class="section">
+            <div class="card-identidad">
+                <img src="img/rick.jpg" class="foto-identidad" alt="Foto del estudiante">
+                <div>
+                    <h3 class="nombre">RICARDO FELIX CHOQUE TORRES</h3>
+                    <p class="slogan">"Solo vive y no pienses tanto; equivocarse no es malo, lo malo es no hacer nada."</p>
+                    <p style="color:var(--muted)">Me llamo Ricardo y me encanta la naturaleza y los animales, especialmente los caballos. Estudio en APSTI y trabajo medio tiempo. Mi meta es crear una empresa de reciclaje en Yunguyo apoyada por la tecnología.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p style="margin:0;color:var(--muted)">© <span id="year"></span> Conexión y Manejo Equino — Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

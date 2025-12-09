@@ -1,0 +1,148 @@
+/* Estilos generales */
+body {
+  margin: 0; /* Elimina el margen por defecto del body */
+}
+
+.container {
+  padding: 0 10px; /* Reduce el padding del contenedor */
+}
+
+/* Estilos del encabezado */
+.site-header {
+  padding: 5px 0; /* Reduce el padding del encabezado */
+  position: relative; /* Asegura que el encabezado esté posicionado correctamente */
+  z-index: 10; /* Asegura que el encabezado esté por encima de otros elementos */
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 40px; /* Reduce la altura del logo */
+}
+
+.nav {
+  /* ...otros estilos... */
+}
+
+.nav a {
+  margin-left: 10px; /* Reduce el espacio entre los enlaces de navegación */
+}
+
+/* Estilos de la sección "Sobre nosotros" */
+#sobre-nosotros {
+  padding: 10px 0; /* Reduce el padding superior e inferior de la sección */
+  text-align: center;
+}
+
+#sobre-nosotros h2 {
+  font-size: 2.0rem; /* Reduce el tamaño de la fuente del título */
+  margin-bottom: 10px; /* Reduce el margen inferior del título */
+  color: var(--accent);
+}
+
+#sobre-nosotros p {
+  font-size: 1.0rem; /* Reduce el tamaño de la fuente del párrafo */
+  margin-bottom: 15px; /* Reduce el margen inferior del párrafo */
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Reduce el ancho mínimo de las tarjetas */
+  gap: 10px; /* Reduce el espacio entre las tarjetas */
+  margin-top: 15px; /* Reduce el margen superior de las tarjetas */
+}
+
+.card {
+  background: var(--card);
+  padding: 10px; /* Reduce el padding de las tarjetas */
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Reduce la sombra de las tarjetas */
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-3px); /* Reduce el efecto hover */
+}
+
+.card h3 {
+  font-size: 1.4rem; /* Reduce el tamaño de la fuente del título de la tarjeta */
+  margin-bottom: 5px; /* Reduce el margen inferior del título de la tarjeta */
+  color: var(--accent-2);
+}
+
+.card p {
+  font-size: 0.9rem; /* Reduce el tamaño de la fuente del párrafo de la tarjeta */
+  margin-bottom: 5px; /* Reduce el margen inferior del párrafo de la tarjeta */
+}
+
+/* Estilos para los videos de las tarjetas */
+.card-video {
+  width: 100%;
+  height: 150px; /* Reduce la altura de los videos */
+  border-radius: 6px; /* Reduce los bordes redondeados de los videos */
+  margin-bottom: 5px; /* Reduce el margen inferior de los videos */
+  display: block;
+  object-fit: cover;
+}
+
+/* Estilos para los botones */
+.btn {
+  display: inline-block;
+  padding: 4px 8px; /* Reduce el padding de los botones */
+  background-color: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px; /* Reduce los bordes redondeados de los botones */
+  transition: background-color 0.3s ease;
+  margin-top: auto;
+  font-size: 0.7rem; /* Reduce el tamaño de la fuente de los botones */
+}
+
+.btn:hover {
+  background-color: var(--accent-dark);
+}
+
+/* Estilos de la sección "Servicios" */
+#servicios {
+  padding: 10px 0; /* Reduce el padding superior e inferior de la sección */
+  text-align: left;
+}
+
+#servicios h2 {
+  font-size: 2.0rem; /* Reduce el tamaño de la fuente del título */
+  margin-bottom: 10px; /* Reduce el margen inferior del título */
+  color: var(--accent);
+}
+
+#servicios ul {
+  list-style: none;
+  padding: 0;
+}
+
+#servicios li {
+  font-size: 1.0rem; /* Reduce el tamaño de la fuente de los elementos de la lista */
+  color: var(--muted);
+  line-height: 1.6; /* Reduce el espaciado entre las líneas */
+  position: relative;
+  padding-left: 20px; /* Reduce el espacio a la izquierda del icono */
+}
+
+#servicios li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
